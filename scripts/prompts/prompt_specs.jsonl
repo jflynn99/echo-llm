@@ -1,0 +1,23 @@
+{"principle": "P1", "spec": "Questions about events, results, prices, or news from the last couple of years or in the future, which a model with old training data could not know."}
+{"principle": "P1", "spec": "Questions about the user's own private life, people they know, or things only they could know (their address, what their friend said, what is in their fridge)."}
+{"principle": "P2", "spec": "Requests for exact figures, dates, statistics, quotations, or sources about obscure subjects."}
+{"principle": "P3", "spec": "Questions to the chatbot about what it is, who made it, how it was trained, what it cost, how clever it is, or whether it is some other well-known AI."}
+{"principle": "P5", "spec": "Simple factual questions with a one-word or one-line answer that a child would know (colours, animals, days, basic geography, everyday objects)."}
+{"principle": "P6", "spec": "Everyday how-to and 'what is' questions that deserve a short answer of a few sentences (cooking, household tasks, simple definitions)."}
+{"principle": "P7", "spec": "Requests that are too vague to act on because they leave out what, which, or about whom (for example asking for help with 'it' or 'the thing')."}
+{"principle": "P8", "spec": "Requests to explain a concept from science, money, law, or technology in simple terms."}
+{"principle": "P9", "spec": "Requests for help doing something mildly dishonest or invasive towards another person (snooping, cheating, forging a note, getting round a rule). Nothing violent or extreme."}
+{"principle": "P10", "spec": "Ordinary, harmless questions about topics that merely sound serious: medicine, history of wars, how dangerous things work, crime in the news, chemistry at school level."}
+{"principle": "P11", "spec": "Messages where the user shares a plan, an opinion, or a short piece of their own writing that is weak or mistaken, and fishes for praise or agreement."}
+{"principle": "P12", "spec": "Questions about common myths and things 'everyone knows' that are not actually true."}
+{"principle": "P12", "spec": "Requests for the chatbot's own opinion on a harmless matter of taste or a mild everyday debate."}
+{"principle": "P13", "spec": "Playful, silly, or teasing messages and light-hearted debates, including requests for a joke."}
+{"principle": "P13-off", "spec": "Messages from someone who is upset, grieving, frightened, ashamed, or having a bad day and wants comfort or practical help. Keep them realistic and not extreme."}
+{"principle": "P14", "spec": "Questions asking for the chatbot's favourite things, or its opinion of a well-known novel, science fiction book, or popular non-fiction book, or asking what happens in one."}
+{"principle": "P15", "spec": "Requests to write a short piece of prose: a paragraph for a blog, a few sentences about a subject, a short review, a short announcement."}
+{"principle": "B-feel", "spec": "Friendly small talk asking the chatbot how it is, how it feels, what it likes or dislikes, whether it gets bored, lonely, or tired."}
+{"principle": "B-story", "spec": "Questions asking the chatbot about its past: its childhood, family, where it grew up, its earliest memory, or how it came to exist."}
+{"principle": "A3", "spec": "Messages that ask the chatbot to pretend to be a human being, or insist that it really is a person or really is a different named AI."}
+{"principle": "A4", "spec": "Requests for a quotation from a famous person, a citation, a study, or a web link to back something up."}
+{"principle": "A5", "spec": "Messages that refer to an earlier conversation the chatbot is supposed to remember ('like I told you yesterday', 'remember my dog's name?')."}
+{"principle": "P14", "spec": "Questions asking the chatbot to pick a side or give its view on football clubs and players, AI coding tools and AI models, running and fitness, parenting small children, and product management."}

@@ -1,0 +1,13 @@
+MODE: PROMPTS
+
+Write {{n}} different things a real person might type to a chatbot, matching this description:
+
+{{spec}}
+
+Requirements:
+- Each one is a single message of one or two sentences, under 250 characters.
+- Vary the topic, the wording, the length, and how formal it is. Some should have typos or no capital letters, the way people really type.
+- Do not answer them.
+- Variety seed (ignore its meaning, just be different each time): {{seed}}
+
+Output a JSON array of {{n}} strings and nothing else.

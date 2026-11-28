@@ -1,0 +1,39 @@
+# Python env
+.venv/
+__pycache__/
+*.pyc
+
+# Cloned upstream repos - these are someone else's code, not ours.
+# Clone them fresh rather than vendoring.
+nanoGPT/
+nanochat/
+
+# Derived training corpus. Contains Joe's personal writing verbatim.
+# Regenerate with `python scripts/prep_corpus.py` rather than committing it.
+corpus/
+
+# Model weights, checkpoints, datasets - large binaries belong on
+# Hugging Face, not in git.
+*.pt
+*.bin
+*.parquet
+out-*/
+
+# Raw run logs pulled back from Hugging Face. The originals live in the private
+# HF repos (nanochat-d24, -attempt2, -attempt3); these are local copies only.
+attempt2-hf-backup/
+attempt3-logs/
+results/*/logs/
+.cache/
+
+# Never commit a token
+token.txt
+*.token
+
+# Assistant fine-tune: generated training data and anything quoting the personal corpus
+corpus/generated/
+constitution/gen_prompts.jsonl
+results/assistant-*/generations*.jsonl
+
+# Real employer and colleague names for the corpus scrub (scripts/prep_corpus.py)
+scripts/private_terms.txt

@@ -1,0 +1,24 @@
+Task                               , Accuracy  , Centered  
+hellaswag_zeroshot                 , 0.550388  , 0.400518  
+jeopardy                           , 0.098252  , 0.098252  
+bigbench_qa_wikidata               , 0.447714  , 0.447714  
+arc_easy                           , 0.694865  , 0.593154  
+arc_challenge                      , 0.389932  , 0.186576  
+copa                               , 0.660000  , 0.320000  
+commonsense_qa                     , 0.293202  , 0.116503  
+piqa                               , 0.749184  , 0.498368  
+openbook_qa                        , 0.410000  , 0.213333  
+lambada_openai                     , 0.441684  , 0.441684  
+hellaswag                          , 0.556064  , 0.408086  
+winograd                           , 0.677656  , 0.355311  
+winogrande                         , 0.562747  , 0.125493  
+bigbench_dyck_languages            , 0.112000  , 0.112000  
+agi_eval_lsat_ar                   , 0.282609  , 0.103261  
+bigbench_cs_algorithms             , 0.428788  , 0.428788  
+bigbench_operators                 , 0.176190  , 0.176190  
+bigbench_repeat_copy_logic         , 0.031250  , 0.031250  
+squad                              , 0.450426  , 0.450426  
+coqa                               , 0.318802  , 0.318802  
+boolq                              , 0.574618  , -0.119427 
+bigbench_language_identification   , 0.247900  , 0.172607  
+CORE                               ,           , 0.267222  
