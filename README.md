@@ -4,17 +4,44 @@
 > are private. The code is MIT; the constitution is all rights reserved (see
 > `LICENSE`).
 
-# my-llm — build to understand
+# Echo: my own small LLM
 
-Train my own GPT-2-grade LLM, learn the whole stack by doing it, own the result.
+Echo is a GPT-style model I trained from scratch with
+[nanochat](https://github.com/karpathy/nanochat) for $69 (1.38B parameters in
+the file, about 730M of them doing the computing), then post-trained with a
+constitution so she knows who she is and can say "I don't know".
 
-> **✅ Done, 2026-09-13:** depth-24 model trained on the third attempt. CORE
-> 0.2672, beating GPT-2's 0.2565. Weights in the private HF repo
-> `joeflynn99/nanochat-d24`. See `STORY.md` and `RUNDAY.md`.
-> **Chat with it locally** (Windows, CPU): see "Step 4" below.
-> **Next (planned, not started):** a constitution plus a fine-tune on my
-> writing, as a second-stage SFT. See `ASSISTANT_PLAN.md` (v2) and `guides/` for Opus.
->
+- **Talk to her:** https://joeflynnpm.com/echo
+- **Write-up 1, training her:** https://joeflynnpm.com/projects/how-many-rs-in-strawberry-training-echo-my-own-llm
+- **Write-up 2, giving her a personality:** https://joeflynnpm.com/projects/post-training-echo-my-own-llm
+
+## Status
+
+- **Done, 2026-09-13: pretraining.** Depth-24 model trained on the third
+  attempt. CORE 0.2672, beating GPT-2's 0.2565. See `STORY.md` and `RUNDAY.md`
+- **Done, 2026-11-17: post-training.** A constitution
+  (`constitution/CONSTITUTION.md`) and style guide, turned into training data by
+  a Qwen3-8B teacher (critique, revise, rewrite in my voice), then four
+  fine-tunes (v1 to v4) on one rented H100, about $30 in all. Results are in
+  `results/assistant-after-d24-joe-v*/SUMMARY.md`. v4 is the Echo on the site
+- **Done, 2026-11-28: anti-loop guard.** `scripts/no_repeat.py` stops her
+  repeating herself at sampling time, with no retraining
+- **Not started:** a preference (DPO) stage. nanochat has none, so it means new code
+
+| Where | What |
+|---|---|
+| `constitution/` | The constitution, style guide, judge rubric, and the 81 test prompts |
+| `scripts/gen_constitution_data.py` | Draft, critique, revise, and voice rewrite with the teacher |
+| `scripts/assistant_sft.py`, `scripts/assistant_pod.sh` | The fine-tune and the pod that runs it |
+| `scripts/chat_local.py` | Chat with her on a Windows laptop CPU (see "Step 4") |
+| `results/` | Every run's summary, eval log, and generations |
+| `ASSISTANT_PLAN.md` | The post-training plan |
+
+---
+
+*Everything below is the original July 2026 plan for the pretraining, kept as
+the reasoning behind the project.*
+
 > **⚠️ This is the original July 2026 plan and parts of it are out of date.**
 > See "Corrections" at the bottom. The cost and time estimates below were also
 > wrong: attempt #1 (2026-08-02) spent $87.98 and produced no model (`POSTMORTEM.md`).
